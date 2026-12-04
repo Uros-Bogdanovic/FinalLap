@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinalLap</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/responsive.css" rel="stylesheet" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark moja-navigacija fixed-top">
+        <div class="container navigacija-kontejner centriranje">
+
+            <a class="navbar-brand fw-bold" href="index.html">Final<span class="narandzasta">.Lap</span></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pocetna">Početna</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#prepreke">Prepreke</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#staze">Staze</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#prijava">Prijava</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-nav" href="autor.html">Autor</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-nav-zip" href="projekat.zip" download>ZIP</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--Prva sekcija-->
+     <section class="hero-sekcija d-flex align-items-center" id="pocetna">
+        <div class="container centriranje">
+            <h1 class="hero-naslov fw-bold">Prođi stazu. <span class="narandzasta">Savladaj svaku prepreku.</span></h1>
+            <p class="hero-opis">
+                Trka sa preprekama u prirodi koja testira tvoju snagu, izdržljivost i timski duh. Izaberi stazu po svojoj meri i pomeri sopstvene granice.
+            </p>
+            <div class="hero-dugmici">
+                <a href="#prijava" class="btn btn-glavni">Prijavi se</a>
+                <a href="#prepreke" class="btn btn-sporedni">Vidi prepreke</a>
+            </div>
+
+            <div class="hero-statistika">
+                <div class="stat-stavka">
+                    <span class="stat-broj narandzasta">5</span>
+                    <span class="stat-tekst">prepreka na stazi</span>
+                </div>
+                <div class="stat-stavka">
+                    <span class="stat-broj narandzasta">2</span>
+                    <span class="stat-tekst">staze različite težine</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Druga sekcija-->
+    <section id="prepreke" class="sekcija-prepreke">
+        <div class="container centriranje">
+            <h2 class="naslov-sekcije">Pet prepreka na stazi</h2>
+            <p class="podnaslov-sekcije">Svaka prepreka testira različit aspekt tvoje spremnosti.</p>
+
+            <!-- Prepreka 1 -->
+            <div class="row align-items-center prepreka-red">
+                <div class="col-12 col-lg-6 mb-3 mb-lg-0">
+                    <div class="prepreka-slika">
+                        <img src="assets/img/Zid.jpg" alt="Slika 1: Zid" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 prepreka-tekst">
+                    <span class="prepreka-broj narandzasta">PREPREKA 01</span>
+                    <h3>Zid</h3>
+                    <p>Visoki drveni zid koji zahteva eksplozivni skok i snagu ruku za prelazak.</p>
+                </div>
+            </div>
+
+            <!-- Prepreka 2 -->
+            <div class="row align-items-center prepreka-red flex-lg-row-reverse">
+                <div class="col-12 col-lg-6 mb-3 mb-lg-0">
+                    <div class="prepreka-slika">
+                        <img src="assets/img/BlatnaJama.jpg" alt="Slika 2: Blatna jama" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 prepreka-tekst">
+                    <span class="prepreka-broj narandzasta">PREPREKA 02</span>
+                    <h3>Blatna jama</h3>
+                    <p>Duboko blato koje usporava svaki korak i testira tvoju izdržljivost.</p>
+                </div>
+            </div>
+
+            <!-- Prepreka 3 -->
+            <div class="row align-items-center prepreka-red">
+                <div class="col-12 col-lg-6 mb-3 mb-lg-0">
+                    <div class="prepreka-slika">
+                        <img src="assets/img/ZicanaMreza.jpg" alt="Slika 3: Žičana mreža" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 prepreka-tekst">
+                    <span class="prepreka-broj narandzasta">PREPREKA 03</span>
+                    <h3>Žičana mreža</h3>
+                    <p>Nisko puzanje ispod zategnute mreže uz maksimalnu brzinu i fokus.</p>
+                </div>
+            </div>
+
+            <!-- Prepreka 4 -->
+            <div class="row align-items-center prepreka-red flex-lg-row-reverse">
+                <div class="col-12 col-lg-6 mb-3 mb-lg-0">
+                    <div class="prepreka-slika">
+                        <img src="assets/img/Konopac.png" alt="Slika 4: Konopac" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 prepreka-tekst">
+                    <span class="prepreka-broj narandzasta">PREPREKA 04</span>
+                    <h3>Konopac</h3>
+                    <p>Penjanje uz vertikalni konopac do zvona na vrhu pomoću pravilne tehnike.</p>
+                </div>
+            </div>
+
+            <!-- Prepreka 5 -->
+            <div class="row align-items-center prepreka-red">
+                <div class="col-12 col-lg-6 mb-3 mb-lg-0">
+                    <div class="prepreka-slika">
+                        <img src="assets/img/GredaIznadVode.jpg" alt="Slika 5: Greda iznad vode" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 prepreka-tekst">
+                    <span class="prepreka-broj narandzasta">PREPREKA 05</span>
+                    <h3>Greda iznad vode</h3>
+                    <p>Održavanje ravnoteže na uskoj klizavoj gredi u samom finišu trke.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Treca sekcija-->
+    <section id="staze" class="sekcija-staze">
+        <div class="container centriranje">
+            <h2 class="naslov-sekcije">Izaberi stazu</h2>
+            <p class="podnaslov-sekcije">Dve staze za dva nivoa spremnosti. Broj slobodnih mesta se menja sa svakom prijavom.</p>
+
+            <div class="staze-mreza" id="staze-lista"></div>
+        </div>
+    </section>
+
+    <!--Cetvrta sekcija-->
+    <section id="prijava" class="sekcija-prijava">
+        <div class="container centriranje">
+            <h2 class="naslov-sekcije">Prijava za trku</h2>
+            <p class="podnaslov-sekcije">Popuni sva polja. Ako nešto nije u redu, poruka se pojavjuje ispod polja.</p>
+
+            <div class="row g-4">
+                <div class="col-12 col-lg-8">
+                    <form id="forma-prijava" class="forma-prijava" action="#" method="post" novalidate>
+
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="ime" class="form-label">Ime</label>
+                                <input type="text" class="form-control" id="ime" placeholder="Unesite ime">
+                                <p class="greska" id="greska-ime"></p>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="prezime" class="form-label">Prezime</label>
+                                <input type="text" class="form-control" id="prezime" placeholder="Unesite prezime">
+                                <p class="greska" id="greska-prezime"></p>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="telefon" class="form-label">Broj telefona</label>
+                                <input type="tel" class="form-control" id="telefon" placeholder="06...">
+                                <p class="greska" id="greska-telefon"></p>
+                            </div>
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="email" class="form-label">E-mail adresa</label>
+                                <input type="email" class="form-control" id="email" placeholder="ime@primer.com">
+                                <p class="greska" id="greska-email"></p>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <span class="form-label d-block">Staza</span>
+                            <div id="radio-staze" class="forma-opcije"></div>
+                            <p class="greska" id="greska-staza"></p>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="majica" class="form-label">Veličina majice</label>
+                            <select class="form-select" id="majica"></select>
+                            <p class="greska" id="greska-majica"></p>
+                        </div>
+
+                        <div class="mb-3">
+                            <span class="form-label d-block">Dodatno</span>
+                            <div id="lista-dodataka" class="forma-opcije"></div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="napomena" class="form-label">Napomena</label>
+                            <textarea class="form-control" id="napomena" rows="3" placeholder="Zdravstvene napomene..."></textarea>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="forma-opcija">
+                                <input type="checkbox" id="pravila">
+                                <label for="pravila">Prihvatam pravila trke</label>
+                            </div>
+                            <p class="greska" id="greska-pravila"></p>
+                        </div>
+
+                        <div class="cena-red">
+                            <span>Ukupno za uplatu</span>
+                            <strong id="cena-prikaz">0 RSD</strong>
+                        </div>
+
+                        <button type="submit" class="btn btn-glavni w-100" id="dugme-slanje">Pošalji prijavu</button>
+                        <div id="rezultat-prijave" class="rezultat-prijave" role="status"></div>
+                    </form>
+                </div>
+                <div class="col-12 col-lg-4">
+                    <aside class="prijave-kutija">
+                        <h3>Poslednje prijave</h3>
+                        <p class="prazna-lista" id="prazna-lista">Još nema prijava. Budi prvi!</p>
+                        <ul id="lista-prijava" class="lista-prijava"></ul>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <footer class="moj-futer">
+        <div class="centriranje futer-kontejner">
+            <div class="futer-prava">
+                <p>Final.Lap | Uroš Bogdanović</p>
+            </div>
+
+            <div class="futer-linkovi">
+                <a href="autor.html" class="futer-link">Autor</a>
+                <span class="separator">|</span>
+                <a href="Final.Lap-Dokumentacija.pdf" target="_blank" class="futer-link pdf-link">DOKUMENTACIJA</a>
+            </div>
+        </div>
+    </footer>
+
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

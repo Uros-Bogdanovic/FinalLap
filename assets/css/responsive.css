@@ -1,0 +1,64 @@
+@media (max-width: 992px){
+    .centriranje{
+        width: 90%;
+    }
+    .navbar-nav {
+        padding-top: 15px;
+        gap: 8px;
+    }
+    .moja-navigacija .btn-nav,
+    .moja-navigacija .btn-nav-zip {
+        margin-left: 0;
+        display: inline-block;
+        width: fit-content;
+    }
+    .hero-naslov {
+        font-size: 3rem;
+    }
+    .prepreka-tekst {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .staze-mreza {
+        flex-direction: column;
+        gap: 25px;
+    }
+}
+
+
+@media (max-width: 576px) {
+    .hero-sekcija {
+        min-height: auto;
+        padding-top: 105px;
+        padding-bottom: 50px;
+    }
+    .hero-naslov {
+        font-size: 2.2rem;
+    }
+    .hero-opis {
+        font-size: 1.05rem;
+    }
+    .hero-dugmici {
+        flex-direction: column;
+    }
+
+    .hero-dugmici .btn {
+        width: 100%;
+    }
+
+    .hero-statistika {
+        gap: 35px;
+    }
+
+    .stat-broj {
+        font-size: 1.9rem;
+    }
+    .staza-kartica {
+        padding: 25px;
+    }
+
+    .staza-podaci {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
